@@ -14,6 +14,13 @@
       summary: Convert and process multi-channel BI500 acoustic data with echopype.
       image: images/gallery/BI500_getting_started.png
 
+    - name: Getting Started with Echopype for broadband TS
+      website: getting_started_FM_TS.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/getting_started_FM_TS.ipynb
+      notebook: getting_started_FM_TS.ipynb
+      summary: A minimum example to get started on Echopype functions for broadband target strength (TS) estimation.
+      image: images/gallery/11_getting_started_FM_TS.png
+
 - section: Processing
   items:
     - name: Watching Eclipse from a Moored Echosounder

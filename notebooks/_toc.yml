@@ -6,6 +6,7 @@ parts:
     chapters:
       - file: getting_started
       - file: BI500_getting_started
+      - file: getting_started_FM_TS
 
   - caption: Processing
     numbered: False
