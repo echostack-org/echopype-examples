@@ -13,6 +13,7 @@ parts:
     chapters:
       - file: OOI_eclipse
       - file: seafloor_detection
+      - file: single_target_detection_CW_splitbeam
       - file: transient_noise
       - file: ship_tracks
       - file: krill_freq_diff

@@ -19,7 +19,7 @@
       repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/getting_started_FM_TS.ipynb
       notebook: getting_started_FM_TS.ipynb
       summary: A minimum example to get started on Echopype functions for broadband target strength (TS) estimation.
-      image: images/gallery/11_getting_started_FM_TS.png
+      image: images/gallery/getting_started_FM_TS.png
 
 - section: Processing
   items:
@@ -36,6 +36,13 @@
       notebook: seafloor_detection.ipynb
       summary: Seafloor detection with echopype (two algorithms) and use of echoregions; compute a bottom line and mask below-bottom data.
       image: images/gallery/seafloor.png
+
+    - name: Single target detection (CW split beam)
+      website: single_target_detection_CW_splitbeam.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/single_target_detection_CW_splitbeam.ipynb
+      notebook: single_target_detection_CW_splitbeam.ipynb
+      summary: Detect and refine single acoustic targets in CW split-beam data using echopype, including beam compensation and target strength estimation.
+      image: images/gallery/single_target_detection_CW_splitbeam.png
 
     - name: Transient Noise Removal
       website: transient_noise.html
