@@ -153,3 +153,6 @@ notebooks/exports/
 notebooks/dask-worker-space/
 notebooks/example_data/ONC/
 *.DS_Store
+
+# Local research and validation notebooks
+/local_notebooks/

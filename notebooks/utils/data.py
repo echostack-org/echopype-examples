@@ -16,6 +16,15 @@ DATASETS = {
             "crimac_tsf_reference_outputs.npz",
         ],
     },
+    "sv_spectrum_example_data": {
+        "release": "example-data-v1",
+        "asset": "sv_spectrum_example_data.zip",
+        "sha256": "37fbfe60c30e729f7a9bb454fd57e6b18e2a3db294f7b409b76c2de1de63750b",
+        "files": [
+            "IMR-D20210507-T074652-Svf.raw",
+            "crimac_svf_reference_outputs.npz",
+        ],
+    },
 }
 
 
