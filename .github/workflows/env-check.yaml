@@ -17,9 +17,9 @@ jobs:
       - name: Setup miniconda
         uses: conda-incubator/setup-miniconda@v4
         with:
-          activate-environment: echopype
+          activate-environment: echopype-examples
           miniconda-version: "latest"
-          environment-file: binder/environment.yml
+          environment-file: .binder/environment.yml
           channel-priority: strict
           show-channel-urls: true
           use-only-tar-bz2: false

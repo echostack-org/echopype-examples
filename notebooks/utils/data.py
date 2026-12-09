@@ -4,7 +4,7 @@ from zipfile import ZipFile
 
 import pooch
 
-EXAMPLE_DATA_DIR = Path("example_data")
+EXAMPLE_DATA_DIR = Path(__file__).resolve().parents[1] / "example_data"
 
 DATASETS = {
     "ts_spectrum_example_data": {
@@ -23,6 +23,24 @@ DATASETS = {
         "files": [
             "IMR-D20210507-T074652-Svf.raw",
             "crimac_svf_reference_outputs.npz",
+        ],
+    },
+    "ek80_cw_example_data": {
+        "release": "example-data-v1",
+        "asset": "ek80_cw_example_data.zip",
+        "sha256": "dae91c50e2b9fab367aa60f0ebec38ce61bf30b98965b602e15b1ab6c9fbf307",
+        "files": [
+            "D20230626-T235835.raw",
+        ],
+    },
+    "ek80_fm_example_data": {
+        "release": "example-data-v1",
+        "asset": "ek80_fm_example_data.zip",
+        "sha256": "f518bfc492bc9c2b8066f11e75aa29fbe50d3bf31039ec9c249dfdec740713e2",
+        "files": [
+            "SLUAquaSailor2025-Phase0-D20250630-T131111-0.raw",
+            "SLUAquaSailor2025-Phase0-D20250630-T233111-0.raw",
+            "EchoviewCalibrationGotland190711.ecs",
         ],
     },
 }
@@ -50,8 +68,6 @@ def fetch_dataset(name: str, data_dir: Path = EXAMPLE_DATA_DIR) -> Path:
 
     print(f"Verifying dataset archive: {dataset['asset']}")
 
-    # Verify the cached zip archive. If it is missing or its checksum does
-    # not match the expected SHA256, Pooch automatically downloads a fresh copy.
     zip_path = Path(fetcher.fetch(dataset["asset"], progressbar=True))
 
     local_extract_valid = (

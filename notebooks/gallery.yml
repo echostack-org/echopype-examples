@@ -5,7 +5,7 @@
       repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/getting_started/getting_started_CW.ipynb
       notebook: getting_started/getting_started_CW.ipynb
       summary: A minimum example for converting, calibrating, and visualizing CW volume backscattering strength (Sv) data with echopype.
-      image: images/gallery/getting_started.png
+      image: images/gallery/getting_started_CW.png
 
     - name: Getting Started with Sp
       website: getting_started/getting_started_Sp.html
@@ -13,6 +13,13 @@
       notebook: getting_started/getting_started_Sp.ipynb
       summary: Compute and visualize point scattering strength (Sp) from CW echosounder data.
       image: images/gallery/getting_started_Sp.png
+
+    - name: Getting Started with BI500 Data
+      website: getting_started/getting_started_BI500.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/getting_started/getting_started_BI500.ipynb
+      notebook: getting_started/getting_started_BI500.ipynb
+      summary: Convert and process multi-channel BI500 acoustic data with echopype.
+      image: images/gallery/getting_started_BI500.png
 
     - name: Getting Started with Broadband Sv
       website: getting_started/getting_started_FM_Sv.html
@@ -28,22 +35,8 @@
       summary: Compute point scattering strength and target strength spectra Sp(f) and TS(f) for a selected broadband echo.
       image: images/gallery/getting_started_FM_TS.png
 
-    - name: Getting Started with BI500 Data
-      website: getting_started/getting_started_BI500.html
-      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/getting_started/getting_started_BI500.ipynb
-      notebook: getting_started/getting_started_BI500.ipynb
-      summary: Convert and process multi-channel BI500 acoustic data with echopype.
-      image: images/gallery/BI500_getting_started.png
-
 - section: Processing
   items:
-    - name: Watching Eclipse from a Moored Echosounder
-      website: processing/OOI_eclipse.html
-      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/OOI_eclipse.ipynb
-      notebook: processing/OOI_eclipse.ipynb
-      summary: Pairing acoustic data from an upward-looking echosounder and shortwave irradiance measured by a pyrometer on a surface mooring to observe the movement response of zooplankton to a solar eclipse. (Not binder friendly.)
-      image: images/gallery/OOI_eclipse.png
-
     - name: Seafloor Detection
       website: processing/seafloor_detection.html
       repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/seafloor_detection.ipynb
@@ -51,19 +44,19 @@
       summary: Seafloor detection with echopype (two algorithms) and use of echoregions; compute a bottom line and mask below-bottom data.
       image: images/gallery/seafloor.png
 
-    - name: Single target detection (CW split beam)
-      website: processing/single_target_detection_CW_splitbeam.html
-      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/single_target_detection_CW_splitbeam.ipynb
-      notebook: processing/single_target_detection_CW_splitbeam.ipynb
-      summary: Detect and refine single acoustic targets in CW split-beam data using echopype, including beam compensation and target strength estimation.
-      image: images/gallery/single_target_detection_CW_splitbeam.png
-
     - name: Transient Noise Removal
       website: processing/transient_noise.html
       repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/transient_noise.ipynb
       notebook: processing/transient_noise.ipynb
       summary: Transient noise removal with echopype (two algorithms) and exploring the effects on Sv profiles.
       image: images/gallery/transient_noise.png
+
+    - name: Resample Channels to a Common Range Geometry
+      website: processing/resample_to_geometry.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/resample_to_geometry.ipynb
+      notebook: processing/resample_to_geometry.ipynb
+      summary: Resample acoustic variables across channels to a reference channel geometry or a custom ping-dependent range grid.
+      image: images/gallery/resample_to_geometry.png
 
     - name: Ship Tracks Visualisation
       website: processing/ship_tracks.html
@@ -86,6 +79,20 @@
       summary: Incorporate an externally generated mask that identify the occurrence of Pacific hake in ship echosounder data, and compute NASC based on the masked outputs.
       image: images/gallery/NASC.png
 
+    - name: Single target detection (CW split beam)
+      website: processing/single_target_detection_CW_splitbeam.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/single_target_detection_CW_splitbeam.ipynb
+      notebook: processing/single_target_detection_CW_splitbeam.ipynb
+      summary: Detect and refine single acoustic targets in CW split-beam data using echopype, including beam compensation and target strength estimation.
+      image: images/gallery/single_target_detection_CW_splitbeam.png
+
+    - name: Single target detection (FM split beam)
+      website: processing/single_target_detection_FM_splitbeam.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/single_target_detection_FM_splitbeam.ipynb
+      notebook: processing/single_target_detection_FM_splitbeam.ipynb
+      summary: Detect single acoustic targets in FM split-beam data and compute their frequency-dependent target strength TS(f).
+      image: images/gallery/single_target_detection_FM_splitbeam.png
+
     - name: Glider AZFP Processing
       website: processing/glider_AZFP.html
       repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/glider_AZFP.ipynb
@@ -93,12 +100,12 @@
       summary: Process acoustic data from a Slocum glider by incorporating external position, motion, and environmental data and identify zooplankton shoals.
       image: images/gallery/glider.png
 
-    - name: Resample Channels to a Common Range Geometry
-      website: processing/resample_to_geometry.html
-      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/resample_to_geometry.ipynb
-      notebook: processing/resample_to_geometry.ipynb
-      summary: Resample acoustic variables across channels to a reference channel geometry or a custom ping-dependent range grid.
-      image: images/gallery/resample_to_geometry.png
+    - name: Watching Eclipse from a Moored Echosounder
+      website: processing/OOI_eclipse.html
+      repository: https://github.com/echostack-org/echopype-examples/blob/main/notebooks/processing/OOI_eclipse.ipynb
+      notebook: processing/OOI_eclipse.ipynb
+      summary: Pairing acoustic data from an upward-looking echosounder and shortwave irradiance measured by a pyrometer on a surface mooring to observe the movement response of zooplankton to a solar eclipse. (Not binder friendly.)
+      image: images/gallery/OOI_eclipse.png
 
     - name: Single Transect Data Organization (with resampling)
       website: processing/single_transect_ML_data_organization_with_regridding.html
@@ -113,7 +120,6 @@
       notebook: processing/single_transect_ML_data_organization_without_regridding.ipynb
       summary: Single transect data organization for creating interoperable machine learning datasets for echogram classification tasks.
       image: images/gallery/single_transect_data_organization.png
-
 
     - name: Download and Process ONC AZFP Data
       website: processing/onc_azfp_download_process.html

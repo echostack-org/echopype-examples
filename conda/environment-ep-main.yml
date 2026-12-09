@@ -13,6 +13,7 @@ dependencies:
   - numpy
   - pip
   - pooch
+  - gsw
   # -- holoviz --
   - jupyter_bokeh
   - datashader
@@ -24,3 +25,4 @@ dependencies:
     - git+https://github.com/echostack-org/echopype.git@main
     - git+https://github.com/echostack-org/echoregions.git@main
     - onc
+    - echosms

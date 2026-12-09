@@ -6,22 +6,24 @@ parts:
     chapters:
       - file: getting_started/getting_started_CW
       - file: getting_started/getting_started_Sp
+      - file: getting_started/getting_started_BI500
       - file: getting_started/getting_started_FM_Sv
       - file: getting_started/getting_started_FM_TS
-      - file: getting_started/getting_started_BI500
 
   - caption: Processing
     numbered: False
     chapters:
-      - file: processing/OOI_eclipse
+
       - file: processing/seafloor_detection
-      - file: processing/single_target_detection_CW_splitbeam
       - file: processing/transient_noise
+      - file: processing/resample_to_geometry
       - file: processing/ship_tracks
       - file: processing/krill_freq_diff
       - file: processing/hake_mask
+      - file: processing/single_target_detection_CW_splitbeam
+      - file: processing/single_target_detection_FM_splitbeam
       - file: processing/glider_AZFP
-      - file: processing/resample_to_geometry
+      - file: processing/OOI_eclipse
       - file: processing/single_transect_ML_data_organization_with_regridding
       - file: processing/single_transect_ML_data_organization_without_regridding
       - file: processing/onc_azfp_download_process

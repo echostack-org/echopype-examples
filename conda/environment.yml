@@ -11,6 +11,8 @@ dependencies:
   - scipy
   - numba
   - numpy
+  - pooch
+  - gsw
   - pip
   - jupyter_bokeh
   - datashader
@@ -21,3 +23,4 @@ dependencies:
       - echoregions
       - echoshader
       - onc
+      - echosms
