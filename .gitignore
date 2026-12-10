@@ -6,6 +6,20 @@ __pycache__/
 # C extensions
 *.so
 
+# User-generated files
+notebooks/exports/
+notebooks/dask-worker-space/
+
+# Local example datasets and release archives
+notebooks/example_data/*.zip
+notebooks/example_data/ts_spectrum_example_data/
+notebooks/example_data/sv_spectrum_example_data/
+notebooks/example_data/ek80_cw_example_data/
+notebooks/example_data/ek80_fm_example_data/
+/example_assets/
+
+*.DS_Store
+
 # Distribution / packaging
 .Python
 build/
@@ -143,3 +157,6 @@ notebooks/exports/
 notebooks/dask-worker-space/
 notebooks/example_data/ONC/
 *.DS_Store
+
+# Local research and validation notebooks
+/local_notebooks/

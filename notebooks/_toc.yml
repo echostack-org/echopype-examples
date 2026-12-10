@@ -4,22 +4,29 @@ parts:
   - caption: Getting started
     numbered: False
     chapters:
-      - file: getting_started
-      - file: BI500_getting_started
+      - file: getting_started/getting_started_CW
+      - file: getting_started/getting_started_Sp
+      - file: getting_started/getting_started_BI500
+      - file: getting_started/getting_started_FM_Sv
+      - file: getting_started/getting_started_FM_TS
 
   - caption: Processing
     numbered: False
     chapters:
-      - file: OOI_eclipse
-      - file: seafloor_detection
-      - file: transient_noise
-      - file: ship_tracks
-      - file: krill_freq_diff
-      - file: hake_mask
-      - file: glider_AZFP
-      - file: resample_to_geometry
-      - file: single_transect_data_organization
-      - file: onc_azfp_download_process
+
+      - file: processing/seafloor_detection
+      - file: processing/transient_noise
+      - file: processing/resample_to_geometry
+      - file: processing/ship_tracks
+      - file: processing/krill_freq_diff
+      - file: processing/hake_mask
+      - file: processing/single_target_detection_CW_splitbeam
+      - file: processing/single_target_detection_FM_splitbeam
+      - file: processing/glider_AZFP
+      - file: processing/OOI_eclipse
+      - file: processing/single_transect_ML_data_organization_with_regridding
+      - file: processing/single_transect_ML_data_organization_without_regridding
+      - file: processing/onc_azfp_download_process
 
   - caption: Benchmarks
     numbered: False
@@ -30,4 +37,4 @@ parts:
   - caption: Community showcase
     numbered: False
     chapters:
-      - file: community_showcase
+      - file: community_update/community_showcase
